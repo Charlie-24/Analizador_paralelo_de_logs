@@ -1,0 +1,16 @@
+# Caché que crea Python al ejecutar el código (se regenera sola)
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales (cada persona crea el suyo con: python -m venv .venv)
+.venv/
+venv/
+
+# Claves y contraseñas: nunca se suben
+.env
+
+# Configuración del editor y archivos del sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
